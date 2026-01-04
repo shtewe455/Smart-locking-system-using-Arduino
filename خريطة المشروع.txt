@@ -1,0 +1,50 @@
+| RC522 Pin | Arduino Mega Pin |
+| --------- | ---------------- |
+| SDA       | 53               |
+| SCK       | 52               |
+| MOSI      | 51               |
+| MISO      | 50               |
+| RST       | 49                |
+| GND       | GND              |
+| 3.3V      | 3.3V             |
+
+| SIM800A Pin | Arduino Mega Pin                                             |
+| ----------- | ------------------------------------------------------------ |
+| TX          | 18                                                   |
+| RX          | 19                                                     |
+| GND         | GND                                                          |
+| VCC         | 5v|
+
+| LCD I2C Pin | Arduino Mega Pin |
+| ----------- | ---------------- |
+| SDA         | 20               |
+| SCL         | 21               |
+| VCC         | 5V               |
+| GND         | GND              |
+
+| Keypad Pin     | Arduino Mega Pin |
+| -------------- | ---------------- |
+| R1             | 22               |
+| R2             | 23               |
+| R3             | 24               |
+| R4             | 25               |
+| C1             | 26               |
+| C2             | 27               |
+| C3             | 28               |
+| C4             | 29               |
+
+| Relay Pin | Arduino Mega Pin |
+| --------- | ---------------- |
+| IN        | 30               |
+| GND       | GND              |
+| VCC       | 5V               |
+
+| Buzzer Pin | Arduino Mega Pin |
+| ---------- | ---------------- |
+| s          | 31               |
+| +          | 5v               |
+| -          | GND              |
+
+
+
+
